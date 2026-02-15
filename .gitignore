@@ -1,0 +1,40 @@
+# Environment
+.env
+.env.backup
+.env.production
+.env.local
+
+# Dependencies
+/simulasi-antrian-atm/vendor/
+/simulasi-antrian-atm/node_modules/
+/simulasi-antrian-atm/public/build/
+/simulasi-antrian-atm/public/hot
+/simulasi-antrian-atm/public/storage
+
+# Laravel generated
+/simulasi-antrian-atm/storage/*.key
+/simulasi-antrian-atm/storage/pail
+/simulasi-antrian-atm/.phpunit.result.cache
+/simulasi-antrian-atm/.phpunit.cache
+/simulasi-antrian-atm/bootstrap/cache/*.php
+
+# IDE
+.vscode/
+.idea/
+.fleet/
+.nova/
+.zed/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Auth
+auth.json
+Homestead.json
+Homestead.yaml
